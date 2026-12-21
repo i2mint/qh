@@ -53,7 +53,7 @@ with test_app(app) as client:
 
 ## What You Can Do From Here
 
-### 🚀 Async Task Processing (NEW in v0.5.0)
+### 🚀 Async Task Processing
 
 Handle long-running operations without blocking:
 
@@ -577,7 +577,7 @@ app = mk_app(
 )
 ```
 
-### From v0.4.0 to v0.5.0
+### Adding async task processing
 
 The async task feature is fully backward compatible. Existing apps will work without changes.
 
