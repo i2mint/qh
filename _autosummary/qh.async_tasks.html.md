@@ -218,7 +218,7 @@ Cancellation is best-effort and may not work for all executors.
 * **Returns:**
   True if task was cancelled or deleted
 
-#### create_task(func, args=(), kwargs=None, , owner=None)
+#### create_task(func, args=(), kwargs=None, `*`, owner=None)
 
 Create and submit a new task.
 

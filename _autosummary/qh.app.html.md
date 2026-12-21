@@ -34,7 +34,7 @@ Main entry points:
 | [`mk_app`](#qh.app.mk_app)(funcs, \*[, app, config, ...])       | Create a FastAPI application whose routes call the given Python functions.   |
 | [`print_routes`](#qh.app.print_routes)(app)                           | Print a text table of a FastAPI app's routes (methods, path, endpoint name). |
 
-### qh.app.create_app(funcs, , app=None, config=None, use_conventions=False, async_funcs=None, async_config=None, enhanced_openapi=True, expose_errors=None, global_task_endpoints=False, \*\*kwargs)
+### qh.app.create_app(funcs, `*`, app=None, config=None, use_conventions=False, async_funcs=None, async_config=None, enhanced_openapi=True, expose_errors=None, global_task_endpoints=False, \*\*kwargs)
 
 Create a FastAPI application whose routes call the given Python functions.
 
@@ -184,7 +184,7 @@ List the routes of a FastAPI app as plain dicts.
 ('/add', ['POST'], True)
 ```
 
-### qh.app.make_app(funcs, , app=None, config=None, use_conventions=False, async_funcs=None, async_config=None, enhanced_openapi=True, expose_errors=None, global_task_endpoints=False, \*\*kwargs)
+### qh.app.make_app(funcs, `*`, app=None, config=None, use_conventions=False, async_funcs=None, async_config=None, enhanced_openapi=True, expose_errors=None, global_task_endpoints=False, \*\*kwargs)
 
 Create a FastAPI application whose routes call the given Python functions.
 
@@ -306,7 +306,7 @@ With async support:
 Now `POST /expensive_task?async=true` returns `{"task_id": ...}` and
 `GET /tasks/{task_id}/result` returns the result when ready.
 
-### qh.app.mk_app(funcs, , app=None, config=None, use_conventions=False, async_funcs=None, async_config=None, enhanced_openapi=True, expose_errors=None, global_task_endpoints=False, \*\*kwargs)
+### qh.app.mk_app(funcs, `*`, app=None, config=None, use_conventions=False, async_funcs=None, async_config=None, enhanced_openapi=True, expose_errors=None, global_task_endpoints=False, \*\*kwargs)
 
 Create a FastAPI application whose routes call the given Python functions.
 

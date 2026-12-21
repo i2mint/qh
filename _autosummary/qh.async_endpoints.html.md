@@ -23,7 +23,7 @@ that app’s own `TaskConfig` objects (never a process-wide, name-keyed registry
 | [`add_task_endpoints`](#qh.async_endpoints.add_task_endpoints)(app, func_name[, ...])       | Add task management endpoints for a specific function.                                                                                                                                          |
 | [`task_info_for_client`](#qh.async_endpoints.task_info_for_client)(task_info, \*[, ...])      | The client-facing view of a task: `TaskInfo.to_dict()` without the traceback and owner, with the result's private attributes left out, and with the error text replaced unless `expose_errors`. |
 
-### qh.async_endpoints.add_app_task_endpoints(app, task_configs, , path_prefix='/tasks', expose_errors=False)
+### qh.async_endpoints.add_app_task_endpoints(app, task_configs, `*`, path_prefix='/tasks', expose_errors=False)
 
 Add one set of task endpoints serving the tasks of all the given functions.
 
@@ -42,7 +42,7 @@ allows it.
 * **Return type:**
   [`None`](https://docs.python.org/3/builtins/constants.html#None)
 
-### qh.async_endpoints.add_global_task_endpoints(app, path_prefix='/tasks', , task_configs=None, expose_errors=False)
+### qh.async_endpoints.add_global_task_endpoints(app, path_prefix='/tasks', `*`, task_configs=None, expose_errors=False)
 
 Add global task management endpoints (cross all functions).
 
@@ -64,7 +64,7 @@ tasks of every caller, except that a function whose `TaskConfig` has a
 * **Return type:**
   [`None`](https://docs.python.org/3/builtins/constants.html#None)
 
-### qh.async_endpoints.add_task_endpoints(app, func_name, path_prefix='/tasks', , task_config=None, expose_errors=False)
+### qh.async_endpoints.add_task_endpoints(app, func_name, path_prefix='/tasks', `*`, task_config=None, expose_errors=False)
 
 Add task management endpoints for a specific function.
 
@@ -88,7 +88,7 @@ Creates the following endpoints:
 * **Return type:**
   [`None`](https://docs.python.org/3/builtins/constants.html#None)
 
-### qh.async_endpoints.task_info_for_client(task_info, , expose_errors=False)
+### qh.async_endpoints.task_info_for_client(task_info, `*`, expose_errors=False)
 
 The client-facing view of a task: `TaskInfo.to_dict()` without the
 traceback and owner, with the result’s private attributes left out, and with

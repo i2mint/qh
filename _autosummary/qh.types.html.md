@@ -118,7 +118,7 @@ Get TransformSpec for a type.
 * **Return type:**
   [`Optional`](https://docs.python.org/3/library/typing.html#typing.Optional)[[`TransformSpec`](qh.rules.html.md#qh.rules.TransformSpec)]
 
-#### register(python_type, , to_json, from_json, http_location=HttpLocation.JSON_BODY, content_type=None)
+#### register(python_type, `*`, to_json, from_json, http_location=HttpLocation.JSON_BODY, content_type=None)
 
 Register a type handler.
 
@@ -152,7 +152,7 @@ Get handler for a type from global registry.
 * **Return type:**
   [`Optional`](https://docs.python.org/3/library/typing.html#typing.Optional)[[`TypeHandler`](#qh.types.TypeHandler)]
 
-### qh.types.public_jsonable(obj, , \_path=())
+### qh.types.public_jsonable(obj, `*`, \_path=())
 
 Prepare a value for JSON encoding (`fastapi.encoders.jsonable_encoder`)
 without ever exposing `_private` attributes of the objects inside it.
@@ -173,7 +173,7 @@ are. Dict keys are data, not attributes, so they are never filtered.
 * **Return type:**
   [`Any`](https://docs.python.org/3/library/typing.html#typing.Any)
 
-### qh.types.register_json_type(cls=None, , to_json=None, from_json=None)
+### qh.types.register_json_type(cls=None, `*`, to_json=None, from_json=None)
 
 Decorator to register a custom type.
 
@@ -217,7 +217,7 @@ Can be used as:
 ...         self.y = y
 ```
 
-### qh.types.register_type(python_type, , to_json, from_json, http_location=HttpLocation.JSON_BODY, content_type=None)
+### qh.types.register_type(python_type, `*`, to_json, from_json, http_location=HttpLocation.JSON_BODY, content_type=None)
 
 Register a type in the global registry.
 

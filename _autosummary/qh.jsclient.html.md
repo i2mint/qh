@@ -15,7 +15,7 @@ Generates client code for calling qh HTTP services from JavaScript/TypeScript ap
 | [`generate_ts_method`](#qh.jsclient.generate_ts_method)(name, path, method[, ...])   | Generate the TypeScript class method for one endpoint -- no interface.         |
 | [`python_type_to_ts_type`](#qh.jsclient.python_type_to_ts_type)(python_type)             | Convert Python type annotation to TypeScript type.                             |
 
-### qh.jsclient.export_js_client(openapi_spec, , class_name='ApiClient', use_axios=False, base_url='http://localhost:8000')
+### qh.jsclient.export_js_client(openapi_spec, `*`, class_name='ApiClient', use_axios=False, base_url='http://localhost:8000')
 
 Generate JavaScript client class from OpenAPI spec.
 
@@ -39,7 +39,7 @@ Generate JavaScript client class from OpenAPI spec.
 >>> js_code = export_js_client(spec, use_axios=True)
 ```
 
-### qh.jsclient.export_ts_client(openapi_spec, , class_name='ApiClient', use_axios=False, base_url='http://localhost:8000')
+### qh.jsclient.export_ts_client(openapi_spec, `*`, class_name='ApiClient', use_axios=False, base_url='http://localhost:8000')
 
 Generate TypeScript client class from OpenAPI spec.
 

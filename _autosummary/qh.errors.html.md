@@ -24,7 +24,7 @@ development or when every client is trusted.
 | [`error_detail`](#qh.errors.error_detail)(exc, \*, context[, ...])   | Log `exc` (with traceback) under a fresh error id and return the text to send to the client.   |
 |------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
 
-### qh.errors.error_detail(exc, , context, expose_errors=False, exposed_text=None)
+### qh.errors.error_detail(exc, `*`, context, expose_errors=False, exposed_text=None)
 
 Log `exc` (with traceback) under a fresh error id and return the text to
 send to the client.

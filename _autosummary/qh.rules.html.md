@@ -39,7 +39,7 @@ Bases: [`object`](https://docs.python.org/3/builtins/functions.html#object)
 
 Rule that combines multiple conditions.
 
-#### match(, param_name, param_type, param_default, func, func_name)
+#### match(`*`, param_name, param_type, param_default, func, func_name)
 
 Match based on combination of sub-rules.
 
@@ -52,7 +52,7 @@ Bases: [`object`](https://docs.python.org/3/builtins/functions.html#object)
 
 Rule that matches based on default values.
 
-#### match(, param_name, param_type, param_default, func, func_name)
+#### match(`*`, param_name, param_type, param_default, func, func_name)
 
 Match if predicate returns True for default value.
 
@@ -65,7 +65,7 @@ Bases: [`object`](https://docs.python.org/3/builtins/functions.html#object)
 
 Rule that matches based on function name pattern.
 
-#### match(, param_name, param_type, param_default, func, func_name)
+#### match(`*`, param_name, param_type, param_default, func, func_name)
 
 Match by function name pattern.
 
@@ -78,7 +78,7 @@ Bases: [`object`](https://docs.python.org/3/builtins/functions.html#object)
 
 Rule that matches based on function.
 
-#### match(, param_name, param_type, param_default, func, func_name)
+#### match(`*`, param_name, param_type, param_default, func, func_name)
 
 Match by function object and parameter name.
 
@@ -97,7 +97,7 @@ Bases: [`object`](https://docs.python.org/3/builtins/functions.html#object)
 
 Rule that matches based on parameter name.
 
-#### match(, param_name, param_type, param_default, func, func_name)
+#### match(`*`, param_name, param_type, param_default, func, func_name)
 
 Match by parameter name.
 
@@ -110,7 +110,7 @@ Bases: [`Protocol`](https://docs.python.org/3/library/typing.html#typing.Protoco
 
 Protocol for transformation rules.
 
-#### match(, param_name, param_type, param_default, func, func_name)
+#### match(`*`, param_name, param_type, param_default, func, func_name)
 
 Check if this rule matches the given parameter context.
 
@@ -176,7 +176,7 @@ Bases: [`object`](https://docs.python.org/3/builtins/functions.html#object)
 
 Rule that matches based on parameter type.
 
-#### match(, param_name, param_type, param_default, func, func_name)
+#### match(`*`, param_name, param_type, param_default, func, func_name)
 
 Match by type, including type hierarchy.
 

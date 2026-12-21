@@ -86,7 +86,7 @@ return yields `{"type": "null"}` (`qh` still replies with a JSON body).
 * **Return type:**
   [`Dict`](https://docs.python.org/3/library/typing.html#typing.Dict)[[`str`](https://docs.python.org/3/builtins/stdtypes.html#str), [`Any`](https://docs.python.org/3/library/typing.html#typing.Any)]
 
-### qh.openapi.enhance_openapi_schema(app, , include_examples=True, include_python_metadata=True, include_schemas=True, include_transformers=False)
+### qh.openapi.enhance_openapi_schema(app, `*`, include_examples=True, include_python_metadata=True, include_schemas=True, include_transformers=False)
 
 Generate an enhanced OpenAPI schema for a `qh` app.
 
@@ -112,7 +112,7 @@ On top of FastAPI’s base document this fills in what `qh`’s
 * **Returns:**
   the enhanced OpenAPI schema dictionary.
 
-### qh.openapi.export_openapi(app, , include_examples=True, include_python_metadata=True, include_schemas=True, include_transformers=False, output_file=None)
+### qh.openapi.export_openapi(app, `*`, include_examples=True, include_python_metadata=True, include_schemas=True, include_transformers=False, output_file=None)
 
 Export the enhanced OpenAPI schema, optionally writing it to a file.
 
@@ -232,7 +232,7 @@ falls back to FastAPI’s plain schema, so a converter bug can never turn
 * **Returns:**
   the same `app`, for chaining.
 
-### qh.openapi.python_type_to_json_schema(type_hint, schemas, , \_stack=None)
+### qh.openapi.python_type_to_json_schema(type_hint, schemas, `*`, \_stack=None)
 
 Convert a Python type hint to a JSON Schema fragment.
 

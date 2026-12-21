@@ -104,7 +104,7 @@ Convert to FastAPI() constructor kwargs.
 * **Return type:**
   [`Dict`](https://docs.python.org/3/library/typing.html#typing.Dict)[[`str`](https://docs.python.org/3/builtins/stdtypes.html#str), [`Any`](https://docs.python.org/3/library/typing.html#typing.Any)]
 
-### *class* qh.AppRunner(app, , use_server=False, host='127.0.0.1', port=8000, server_timeout=2.0)
+### *class* qh.AppRunner(app, `*`, use_server=False, host='127.0.0.1', port=8000, server_timeout=2.0)
 
 Bases: [`object`](https://docs.python.org/3/builtins/functions.html#object)
 
@@ -273,7 +273,7 @@ Bases: [`object`](https://docs.python.org/3/builtins/functions.html#object)
 
 Rule that matches based on function name pattern.
 
-#### match(, param_name, param_type, param_default, func, func_name)
+#### match(`*`, param_name, param_type, param_default, func, func_name)
 
 Match by function name pattern.
 
@@ -286,7 +286,7 @@ Bases: [`object`](https://docs.python.org/3/builtins/functions.html#object)
 
 Rule that matches based on function.
 
-#### match(, param_name, param_type, param_default, func, func_name)
+#### match(`*`, param_name, param_type, param_default, func, func_name)
 
 Match by function object and parameter name.
 
@@ -367,7 +367,7 @@ Bases: [`object`](https://docs.python.org/3/builtins/functions.html#object)
 
 Rule that matches based on parameter name.
 
-#### match(, param_name, param_type, param_default, func, func_name)
+#### match(`*`, param_name, param_type, param_default, func, func_name)
 
 Match by parameter name.
 
@@ -607,7 +607,7 @@ Cancellation is best-effort and may not work for all executors.
 * **Returns:**
   True if task was cancelled or deleted
 
-#### create_task(func, args=(), kwargs=None, , owner=None)
+#### create_task(func, args=(), kwargs=None, `*`, owner=None)
 
 Create and submit a new task.
 
@@ -775,7 +775,7 @@ Get TransformSpec for a type.
 * **Return type:**
   [`Optional`](https://docs.python.org/3/library/typing.html#typing.Optional)[[`TransformSpec`](qh.rules.html.md#qh.rules.TransformSpec)]
 
-#### register(python_type, , to_json, from_json, http_location=HttpLocation.JSON_BODY, content_type=None)
+#### register(python_type, `*`, to_json, from_json, http_location=HttpLocation.JSON_BODY, content_type=None)
 
 Register a type handler.
 
@@ -801,14 +801,14 @@ Bases: [`object`](https://docs.python.org/3/builtins/functions.html#object)
 
 Rule that matches based on parameter type.
 
-#### match(, param_name, param_type, param_default, func, func_name)
+#### match(`*`, param_name, param_type, param_default, func, func_name)
 
 Match by type, including type hierarchy.
 
 * **Return type:**
   [`Optional`](https://docs.python.org/3/library/typing.html#typing.Optional)[[`TransformSpec`](qh.rules.html.md#qh.rules.TransformSpec)]
 
-### qh.enhance_openapi_schema(app, , include_examples=True, include_python_metadata=True, include_schemas=True, include_transformers=False)
+### qh.enhance_openapi_schema(app, `*`, include_examples=True, include_python_metadata=True, include_schemas=True, include_transformers=False)
 
 Generate an enhanced OpenAPI schema for a `qh` app.
 
@@ -834,7 +834,7 @@ On top of FastAPI’s base document this fills in what `qh`’s
 * **Returns:**
   the enhanced OpenAPI schema dictionary.
 
-### qh.export_js_client(openapi_spec, , class_name='ApiClient', use_axios=False, base_url='http://localhost:8000')
+### qh.export_js_client(openapi_spec, `*`, class_name='ApiClient', use_axios=False, base_url='http://localhost:8000')
 
 Generate JavaScript client class from OpenAPI spec.
 
@@ -858,7 +858,7 @@ Generate JavaScript client class from OpenAPI spec.
 >>> js_code = export_js_client(spec, use_axios=True)
 ```
 
-### qh.export_openapi(app, , include_examples=True, include_python_metadata=True, include_schemas=True, include_transformers=False, output_file=None)
+### qh.export_openapi(app, `*`, include_examples=True, include_python_metadata=True, include_schemas=True, include_transformers=False, output_file=None)
 
 Export the enhanced OpenAPI schema, optionally writing it to a file.
 
@@ -884,7 +884,7 @@ Export the enhanced OpenAPI schema, optionally writing it to a file.
 >>> spec = export_openapi(app, include_examples=True)
 ```
 
-### qh.export_ts_client(openapi_spec, , class_name='ApiClient', use_axios=False, base_url='http://localhost:8000')
+### qh.export_ts_client(openapi_spec, `*`, class_name='ApiClient', use_axios=False, base_url='http://localhost:8000')
 
 Generate TypeScript client class from OpenAPI spec.
 
@@ -956,7 +956,7 @@ falls back to FastAPI’s plain schema, so a converter bug can never turn
 * **Returns:**
   the same `app`, for chaining.
 
-### qh.mk_app(funcs, , app=None, config=None, use_conventions=False, async_funcs=None, async_config=None, enhanced_openapi=True, expose_errors=None, global_task_endpoints=False, \*\*kwargs)
+### qh.mk_app(funcs, `*`, app=None, config=None, use_conventions=False, async_funcs=None, async_config=None, enhanced_openapi=True, expose_errors=None, global_task_endpoints=False, \*\*kwargs)
 
 Create a FastAPI application whose routes call the given Python functions.
 
@@ -1167,7 +1167,7 @@ METHODS  PATH  ENDPOINT
 POST  /add  add
 ```
 
-### qh.python_type_to_json_schema(type_hint, schemas, , \_stack=None)
+### qh.python_type_to_json_schema(type_hint, schemas, `*`, \_stack=None)
 
 Convert a Python type hint to a JSON Schema fragment.
 
@@ -1240,7 +1240,7 @@ smoke check of what a function looks like over HTTP.
 >>> assert result == "Hello, World!"
 ```
 
-### qh.register_json_type(cls=None, , to_json=None, from_json=None)
+### qh.register_json_type(cls=None, `*`, to_json=None, from_json=None)
 
 Decorator to register a custom type.
 
@@ -1284,7 +1284,7 @@ Can be used as:
 ...         self.y = y
 ```
 
-### qh.register_type(python_type, , to_json, from_json, http_location=HttpLocation.JSON_BODY, content_type=None)
+### qh.register_type(python_type, `*`, to_json, from_json, http_location=HttpLocation.JSON_BODY, content_type=None)
 
 Register a type in the global registry.
 
@@ -1308,7 +1308,7 @@ Register a type in the global registry.
 ... )
 ```
 
-### qh.run_app(app, , use_server=False, \*\*kwargs)
+### qh.run_app(app, `*`, use_server=False, \*\*kwargs)
 
 Context manager for running a FastAPI app.
 
@@ -1370,7 +1370,7 @@ Convenience wrapper for integration testing with a real uvicorn server.
 ...     assert response.json() == 20
 ```
 
-### qh.service_running(, url=None, app=None, launcher=None, port=8000, host='127.0.0.1', startup_wait=2.0, readiness_check_interval=0.2, readiness_timeout=10.0, log_level='error')
+### qh.service_running(`*`, url=None, app=None, launcher=None, port=8000, host='127.0.0.1', startup_wait=2.0, readiness_check_interval=0.2, readiness_timeout=10.0, log_level='error')
 
 Ensure an HTTP service is running for testing purposes.
 

@@ -30,7 +30,7 @@ parameter name is rejected here exactly as the router would reject it.
 | [`path_format`](#qh.paths.path_format)(path)                             | The template with converters removed: `/n/{n:int}` -> `/n/{n}`.        |
 | [`path_param_names`](#qh.paths.path_param_names)(path)                        | The parameter names of a route path template, in order of appearance.  |
 
-### qh.paths.fill_path_params(path, values, , quote=True)
+### qh.paths.fill_path_params(path, values, `*`, quote=True)
 
 Replace each parameter of `path` that `values` names with its value.
 

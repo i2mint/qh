@@ -36,7 +36,7 @@ Bases: [`object`](https://docs.python.org/3/builtins/functions.html#object)
 
 Result of parsing a function name.
 
-### qh.conventions.apply_conventions_to_funcs(funcs, , use_conventions=True, base_path='', use_plurals=True)
+### qh.conventions.apply_conventions_to_funcs(funcs, `*`, use_conventions=True, base_path='', use_plurals=True)
 
 Apply conventions to a list of functions.
 
@@ -92,7 +92,7 @@ Infer HTTP method from function name.
 'DELETE'
 ```
 
-### qh.conventions.infer_path_from_function(func, , use_plurals=True, base_path='')
+### qh.conventions.infer_path_from_function(func, `*`, use_plurals=True, base_path='')
 
 Infer RESTful path from function name and signature.
 
@@ -131,7 +131,7 @@ Infer RESTful path from function name and signature.
 '/users/{user_id}'
 ```
 
-### qh.conventions.infer_route_config(func, , use_conventions=True, base_path='', use_plurals=True)
+### qh.conventions.infer_route_config(func, `*`, use_conventions=True, base_path='', use_plurals=True)
 
 Infer complete route configuration from function.
 

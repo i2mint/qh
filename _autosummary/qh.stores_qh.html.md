@@ -17,7 +17,7 @@ which are Mappings of MutableMappings (dict of dicts).
 | [`StoreValue`](#qh.stores_qh.StoreValue)(\*, value)   | Request body for setting store values.   |
 |--------------------------------------------------------------------------|------------------------------------------|
 
-### *class* qh.stores_qh.StoreValue(, value)
+### *class* qh.stores_qh.StoreValue(`*`, value)
 
 Bases: `BaseModel`
 
@@ -27,7 +27,7 @@ Request body for setting store values.
 
 Configuration for the model, should be a dictionary conforming to [`ConfigDict`][pydantic.config.ConfigDict].
 
-### qh.stores_qh.add_mall_access(get_mall, app=None, , write=False, delete=False, caller=None, expose_errors=False)
+### qh.stores_qh.add_mall_access(get_mall, app=None, `*`, write=False, delete=False, caller=None, expose_errors=False)
 
 Add mall/store access endpoints to a FastAPI application.
 
@@ -73,7 +73,7 @@ client can address any user’s mall. `caller` is that check.
 401
 ```
 
-### qh.stores_qh.add_store_access(get_obj, app=None, , methods=None, get_obj_dispatch=None, base_path='/users/{user_id}/mall/{store_key}', dependencies=None, expose_errors=False)
+### qh.stores_qh.add_store_access(get_obj, app=None, `*`, methods=None, get_obj_dispatch=None, base_path='/users/{user_id}/mall/{store_key}', dependencies=None, expose_errors=False)
 
 Add store access endpoints to a FastAPI application.
 
@@ -106,7 +106,7 @@ Add store access endpoints to a FastAPI application.
 * **Returns:**
   FastAPI application instance with store endpoints added
 
-### qh.stores_qh.create_method_endpoint(method_name, config, get_obj_fn, path_params=None, , expose_errors=False, base_path='')
+### qh.stores_qh.create_method_endpoint(method_name, config, get_obj_fn, path_params=None, `*`, expose_errors=False, base_path='')
 
 Create an endpoint function for a specific mapping method.
 

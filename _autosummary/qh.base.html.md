@@ -26,7 +26,7 @@ Main entry points:
 | [`mk_store_dispatcher`](#qh.base.mk_store_dispatcher)(store_getter, \*[, ...])         | Create store dispatcher routes using mk_fastapi_app.                                     |
 | [`name_based_ingress`](#qh.base.name_based_ingress)(\*\*kw)                           | Alias for mk_json_ingress with named transforms.                                         |
 
-### qh.base.mk_fastapi_app(funcs, , app=None, path_prefix='', default_methods=None, path_template='/{func_name}', expose_errors=False)
+### qh.base.mk_fastapi_app(funcs, `*`, app=None, path_prefix='', default_methods=None, path_template='/{func_name}', expose_errors=False)
 
 Expose Python callables as FastAPI routes.
 
@@ -59,7 +59,7 @@ Create an input transformer that applies functions to specific keys in the reque
 * **Return type:**
   [`Callable`](https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable)[[[`dict`](https://docs.python.org/3/builtins/stdtypes.html#dict)[[`str`](https://docs.python.org/3/builtins/stdtypes.html#str), [`Any`](https://docs.python.org/3/library/typing.html#typing.Any)]], [`dict`](https://docs.python.org/3/builtins/stdtypes.html#dict)[[`str`](https://docs.python.org/3/builtins/stdtypes.html#str), [`Any`](https://docs.python.org/3/library/typing.html#typing.Any)]]
 
-### qh.base.mk_store_dispatcher(store_getter, , path_prefix='/stores', \*\*config)
+### qh.base.mk_store_dispatcher(store_getter, `*`, path_prefix='/stores', \*\*config)
 
 Create store dispatcher routes using mk_fastapi_app.
 

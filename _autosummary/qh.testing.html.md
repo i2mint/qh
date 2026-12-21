@@ -45,7 +45,7 @@ Main entry points:
 |----------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------|
 | [`AppRunner`](#qh.testing.AppRunner)(app, \*[, use_server, host, port, ...]) | Context manager for running a FastAPI app in test mode or with a real server. |
 
-### *class* qh.testing.AppRunner(app, , use_server=False, host='127.0.0.1', port=8000, server_timeout=2.0)
+### *class* qh.testing.AppRunner(app, `*`, use_server=False, host='127.0.0.1', port=8000, server_timeout=2.0)
 
 Bases: [`object`](https://docs.python.org/3/builtins/functions.html#object)
 
@@ -122,7 +122,7 @@ The FastAPI app if one was provided, None otherwise
 * **Type:**
   [`Optional`](https://docs.python.org/3/library/typing.html#typing.Optional)[`FastAPI`]
 
-### qh.testing.app_runner(app, , use_server=False, \*\*kwargs)
+### qh.testing.app_runner(app, `*`, use_server=False, \*\*kwargs)
 
 Context manager for running a FastAPI app.
 
@@ -193,7 +193,7 @@ smoke check of what a function looks like over HTTP.
 >>> assert result == "Hello, World!"
 ```
 
-### qh.testing.run_app(app, , use_server=False, \*\*kwargs)
+### qh.testing.run_app(app, `*`, use_server=False, \*\*kwargs)
 
 Context manager for running a FastAPI app.
 
@@ -255,7 +255,7 @@ Convenience wrapper for integration testing with a real uvicorn server.
 ...     assert response.json() == 20
 ```
 
-### qh.testing.service_running(, url=None, app=None, launcher=None, port=8000, host='127.0.0.1', startup_wait=2.0, readiness_check_interval=0.2, readiness_timeout=10.0, log_level='error')
+### qh.testing.service_running(`*`, url=None, app=None, launcher=None, port=8000, host='127.0.0.1', startup_wait=2.0, readiness_check_interval=0.2, readiness_timeout=10.0, log_level='error')
 
 Ensure an HTTP service is running for testing purposes.
 
