@@ -25,7 +25,7 @@
 - [qh.testing](_autosummary/qh.testing.html.md): Run a qh (or any FastAPI) app for a test: in-process, or on a real port.
 - [qh.types](_autosummary/qh.types.html.md): Type registry for qh - automatic serialization/deserialization for custom types.
 - [For AI agents](ai-agents.html.md): qh ships artifacts for coding agents alongside its code. This page lists
-- [About this build](about-this-build.html.md): This documentation was built on 2026-12-21 09:22 UTC from commit 9678f35 on branch master, for qh 0....
+- [About this build](about-this-build.html.md): This documentation was built on 2026-12-24 03:29 UTC from commit b1813a6 on branch master, for qh 0....
 
 ## Optional
 

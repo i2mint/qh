@@ -1,36 +1,38 @@
 {
   "schema_version": 1,
-  "built_at": "2026-12-21T09:22:15Z",
+  "built_at": "2026-12-24T03:29:49Z",
   "package": {
     "name": "qh",
-    "version": "0.0.31",
+    "version": "0.0.33",
     "display_name": "qh",
     "source": "pyproject.toml"
   },
   "git": {
     "available": true,
-    "commit": "9678f3515c54c20502159fb53aacb0e9cb41ae07",
-    "short_commit": "9678f35",
+    "commit": "b1813a657008dd46f952b39a88f9390f90df3edf",
+    "short_commit": "b1813a6",
     "branch": "master",
-    "tags": [],
+    "tags": [
+      "0.0.33"
+    ],
     "dirty": false,
     "remote_url": "https://github.com/i2mint/qh",
-    "commit_url": "https://github.com/i2mint/qh/commit/9678f3515c54c20502159fb53aacb0e9cb41ae07",
+    "commit_url": "https://github.com/i2mint/qh/commit/b1813a657008dd46f952b39a88f9390f90df3edf",
     "error": null
   },
   "ci": {
     "provider": "github",
     "repository": "i2mint/qh",
-    "sha": "9678f3515c54c20502159fb53aacb0e9cb41ae07",
+    "sha": "051fb69ca228c59f2c7794877bbbde2ad906fd0f",
     "sha_in_history": true,
     "ref": "refs/heads/master",
     "ref_name": "master",
-    "run_id": "50768652406",
-    "run_url": "https://github.com/i2mint/qh/actions/runs/50768652406",
+    "run_id": "51500520821",
+    "run_url": "https://github.com/i2mint/qh/actions/runs/51500520821",
     "server_url": "https://github.com"
   },
   "tools": {
-    "epythet": "0.2.26",
+    "epythet": "0.2.32",
     "sphinx": "9.1.1",
     "docutils": "0.22.4",
     "python": "3.12.16"
@@ -60,16 +62,14 @@
   },
   "pypi": {
     "checked": true,
-    "latest": "0.0.32",
-    "relation": "behind",
+    "latest": "0.0.33",
+    "relation": "same",
     "error": null
   },
-  "reproduce": "git clone https://github.com/i2mint/qh && cd qh\ngit checkout 9678f3515c54c20502159fb53aacb0e9cb41ae07\npip install \"epythet==0.2.26\"\nepythet quickstart . --ignore tests/ scrap/ examples/",
+  "reproduce": "git clone https://github.com/i2mint/qh && cd qh\ngit checkout b1813a657008dd46f952b39a88f9390f90df3edf\npip install \"epythet==0.2.32\"\nepythet quickstart . --ignore tests/ scrap/ examples/",
   "warnings": [],
   "alignment": {
-    "aligned": false,
-    "notes": [
-      "The documented version (0.0.31) is behind the latest release on PyPI (0.0.32): `pip install qh` gives newer code than these docs describe."
-    ]
+    "aligned": true,
+    "notes": []
   }
 }

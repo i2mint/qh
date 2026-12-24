@@ -599,7 +599,7 @@ app = mk_app([my_func], async_funcs=["my_func"])
 
 ## Contributing
 
-We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+We welcome contributions! See [CONTRIBUTING.md]() for guidelines.
 
 ## License
 

@@ -1,19 +1,17 @@
 # About this build
 
-This documentation was built on **2026-12-21 09:22 UTC** from commit 9678f35 on branch master, for **qh 0.0.31** (from pyproject.toml).
+This documentation was built on **2026-12-24 03:29 UTC** from commit b1813a6 on branch master, for **qh 0.0.33** (from pyproject.toml).
 
-#### WARNING
-The documentation and the package may be misaligned:
-
-- The documented version (0.0.31) is behind the latest release on PyPI (0.0.32): `pip install qh` gives newer code than these docs describe.
+#### NOTE
+Nothing suggests a mismatch: the tree was clean at the commit above, and the documented version is the one on PyPI.
 
 ## Source
 
 |                     |                                          |
 |---------------------|------------------------------------------|
-| Commit              | 9678f3515c54c20502159fb53aacb0e9cb41ae07 |
+| Commit              | b1813a657008dd46f952b39a88f9390f90df3edf |
 | Branch              | master                                   |
-| Tags at this commit | none                                     |
+| Tags at this commit | 0.0.33                                   |
 | Working tree        | clean                                    |
 | Remote              | https://github.com/i2mint/qh             |
 
@@ -22,15 +20,15 @@ The documentation and the package may be misaligned:
 |              |                                                                               |
 |--------------|-------------------------------------------------------------------------------|
 | Repository   | i2mint/qh                                                                     |
-| Run          | 50768652406                                                                   |
+| Run          | 51500520821                                                                   |
 | Ref          | refs/heads/master                                                             |
-| Event commit | 9678f3515c54c20502159fb53aacb0e9cb41ae07 (in the history of the built commit) |
+| Event commit | 051fb69ca228c59f2c7794877bbbde2ad906fd0f (in the history of the built commit) |
 
 ## Tools
 
 |          |         |
 |----------|---------|
-| epythet  | 0.2.26  |
+| epythet  | 0.2.32  |
 | Sphinx   | 9.1.1   |
 | docutils | 0.22.4  |
 | Python   | 3.12.16 |
@@ -49,14 +47,14 @@ The documentation and the package may be misaligned:
 
 ## Package on PyPI
 
-Latest release: 0.0.32, newer than the documented version (0.0.31).
+Latest release: 0.0.33, the same as the documented version.
 
 ## Reproduce
 
 ```bash
 git clone https://github.com/i2mint/qh && cd qh
-git checkout 9678f3515c54c20502159fb53aacb0e9cb41ae07
-pip install "epythet==0.2.26"
+git checkout b1813a657008dd46f952b39a88f9390f90df3edf
+pip install "epythet==0.2.32"
 epythet quickstart . --ignore tests/ scrap/ examples/
 ```
 
