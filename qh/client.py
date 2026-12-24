@@ -145,9 +145,13 @@ class HttpClient:
                 return response.json()
             except requests.HTTPError as e:
                 # Re-raise with more context
-                error_detail = e.response.text if e.response else str(e)
+                # "is None", since a response with an error status is falsy
+                if e.response is None:
+                    status, error_detail = "unknown", str(e)
+                else:
+                    status, error_detail = e.response.status_code, e.response.text
                 raise RuntimeError(
-                    f"HTTP {method} {url} failed: {e.response.status_code if e.response else 'unknown'} - {error_detail}"
+                    f"HTTP {method} {url} failed: {status} - {error_detail}"
                 ) from e
             except requests.RequestException as e:
                 raise RuntimeError(f"Request to {method} {url} failed: {str(e)}") from e
