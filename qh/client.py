@@ -155,6 +155,15 @@ class HttpClient:
                 ) from e
             except requests.RequestException as e:
                 raise RuntimeError(f"Request to {method} {url} failed: {str(e)}") from e
+            except Exception as e:
+                # another transport's status error (httpx, under mk_client_from_app)
+                # keeps the explanation in its response, not in its message
+                response = getattr(e, "response", None)
+                if getattr(response, "status_code", None) is None:
+                    raise
+                raise RuntimeError(
+                    f"HTTP {method} {url} failed: {response.status_code} - {response.text}"
+                ) from e
 
         # Set function metadata
         client_function.__name__ = name

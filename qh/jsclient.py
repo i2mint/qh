@@ -251,7 +251,7 @@ def generate_js_function(
             func += "    });\n"
         else:
             func += f"    const response = await fetch(url, {{ method: '{method.upper()}' }});\n"
-        func += "    if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);\n"
+        func += "    if (!response.ok) throw new Error(`HTTP error! status: ${response.status} - ${await response.text()}`);\n"
         func += "    return await response.json();\n"
 
     func += "  }\n"
@@ -402,7 +402,7 @@ def generate_ts_method(
             )
         func += (
             "    if (!response.ok) throw new Error("
-            "`HTTP error! status: ${response.status}`);\n"
+            "`HTTP error! status: ${response.status} - ${await response.text()}`);\n"
         )
         func += f"    return await response.json() as {return_type};\n"
 
