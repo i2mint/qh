@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "built_at": "2026-12-24T03:29:49Z",
+  "built_at": "2026-12-29T19:09:59Z",
   "package": {
     "name": "qh",
     "version": "0.0.33",
@@ -9,30 +9,28 @@
   },
   "git": {
     "available": true,
-    "commit": "b1813a657008dd46f952b39a88f9390f90df3edf",
-    "short_commit": "b1813a6",
+    "commit": "fa1183270c0769260c0ce04e2d6ba3e6bc4e2665",
+    "short_commit": "fa11832",
     "branch": "master",
-    "tags": [
-      "0.0.33"
-    ],
+    "tags": [],
     "dirty": false,
     "remote_url": "https://github.com/i2mint/qh",
-    "commit_url": "https://github.com/i2mint/qh/commit/b1813a657008dd46f952b39a88f9390f90df3edf",
+    "commit_url": "https://github.com/i2mint/qh/commit/fa1183270c0769260c0ce04e2d6ba3e6bc4e2665",
     "error": null
   },
   "ci": {
     "provider": "github",
     "repository": "i2mint/qh",
-    "sha": "051fb69ca228c59f2c7794877bbbde2ad906fd0f",
+    "sha": "fa1183270c0769260c0ce04e2d6ba3e6bc4e2665",
     "sha_in_history": true,
     "ref": "refs/heads/master",
     "ref_name": "master",
-    "run_id": "51500520821",
-    "run_url": "https://github.com/i2mint/qh/actions/runs/51500520821",
+    "run_id": "52592962819",
+    "run_url": "https://github.com/i2mint/qh/actions/runs/52592962819",
     "server_url": "https://github.com"
   },
   "tools": {
-    "epythet": "0.2.32",
+    "epythet": "0.2.36",
     "sphinx": "9.1.1",
     "docutils": "0.22.4",
     "python": "3.12.16"
@@ -62,14 +60,16 @@
   },
   "pypi": {
     "checked": true,
-    "latest": "0.0.33",
-    "relation": "same",
+    "latest": "0.0.34",
+    "relation": "behind",
     "error": null
   },
-  "reproduce": "git clone https://github.com/i2mint/qh && cd qh\ngit checkout b1813a657008dd46f952b39a88f9390f90df3edf\npip install \"epythet==0.2.32\"\nepythet quickstart . --ignore tests/ scrap/ examples/",
+  "reproduce": "git clone https://github.com/i2mint/qh && cd qh\ngit checkout fa1183270c0769260c0ce04e2d6ba3e6bc4e2665\npip install \"epythet==0.2.36\"\nepythet quickstart . --ignore tests/ scrap/ examples/",
   "warnings": [],
   "alignment": {
-    "aligned": true,
-    "notes": []
+    "aligned": false,
+    "notes": [
+      "The documented version (0.0.33) is behind the latest release on PyPI (0.0.34): `pip install qh` gives newer code than these docs describe."
+    ]
   }
 }

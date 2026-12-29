@@ -1,4 +1,4 @@
-> built 2026-12-24 03:29 UTC from b1813a6 (master) · qh 0.0.33. Details: build_info.json
+> built 2026-12-29 19:09 UTC from fa11832 (master) · qh 0.0.33. Details: build_info.json
 
 # index.html.md
 
@@ -603,7 +603,7 @@ app = mk_app([my_func], async_funcs=["my_func"])
 
 ## Contributing
 
-We welcome contributions! See [CONTRIBUTING.md]() for guidelines.
+We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
 ## License
 
@@ -5561,18 +5561,20 @@ This site publishes the same documentation in forms that fit an agent’s contex
 
 # About this build
 
-This documentation was built on **2026-12-24 03:29 UTC** from commit b1813a6 on branch master, for **qh 0.0.33** (from pyproject.toml).
+This documentation was built on **2026-12-29 19:09 UTC** from commit fa11832 on branch master, for **qh 0.0.33** (from pyproject.toml).
 
-#### NOTE
-Nothing suggests a mismatch: the tree was clean at the commit above, and the documented version is the one on PyPI.
+#### WARNING
+The documentation and the package may be misaligned:
+
+- The documented version (0.0.33) is behind the latest release on PyPI (0.0.34): `pip install qh` gives newer code than these docs describe.
 
 ## Source
 
 |                     |                                          |
 |---------------------|------------------------------------------|
-| Commit              | b1813a657008dd46f952b39a88f9390f90df3edf |
+| Commit              | fa1183270c0769260c0ce04e2d6ba3e6bc4e2665 |
 | Branch              | master                                   |
-| Tags at this commit | 0.0.33                                   |
+| Tags at this commit | none                                     |
 | Working tree        | clean                                    |
 | Remote              | https://github.com/i2mint/qh             |
 
@@ -5581,15 +5583,15 @@ Nothing suggests a mismatch: the tree was clean at the commit above, and the doc
 |              |                                                                               |
 |--------------|-------------------------------------------------------------------------------|
 | Repository   | i2mint/qh                                                                     |
-| Run          | 51500520821                                                                   |
+| Run          | 52592962819                                                                   |
 | Ref          | refs/heads/master                                                             |
-| Event commit | 051fb69ca228c59f2c7794877bbbde2ad906fd0f (in the history of the built commit) |
+| Event commit | fa1183270c0769260c0ce04e2d6ba3e6bc4e2665 (in the history of the built commit) |
 
 ## Tools
 
 |          |         |
 |----------|---------|
-| epythet  | 0.2.32  |
+| epythet  | 0.2.36  |
 | Sphinx   | 9.1.1   |
 | docutils | 0.22.4  |
 | Python   | 3.12.16 |
@@ -5608,14 +5610,14 @@ Nothing suggests a mismatch: the tree was clean at the commit above, and the doc
 
 ## Package on PyPI
 
-Latest release: 0.0.33, the same as the documented version.
+Latest release: 0.0.34, newer than the documented version (0.0.33).
 
 ## Reproduce
 
 ```bash
 git clone https://github.com/i2mint/qh && cd qh
-git checkout b1813a657008dd46f952b39a88f9390f90df3edf
-pip install "epythet==0.2.32"
+git checkout fa1183270c0769260c0ce04e2d6ba3e6bc4e2665
+pip install "epythet==0.2.36"
 epythet quickstart . --ignore tests/ scrap/ examples/
 ```
 

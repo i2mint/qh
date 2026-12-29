@@ -439,7 +439,7 @@
 </span><span id="line-251">            <span class="n">func</span> <span class="o">+=</span> <span class="s2">"    });</span><span class="se">\n</span><span class="s2">"</span>
 </span><span id="line-252">        <span class="k">else</span><span class="p">:</span>
 </span><span id="line-253">            <span class="n">func</span> <span class="o">+=</span> <span class="sa">f</span><span class="s2">"    const response = await fetch(url, </span><span class="se">{{</span><span class="s2"> method: '</span><span class="si">{</span><span class="n">method</span><span class="o">.</span><span class="n">upper</span><span class="p">()</span><span class="si">}</span><span class="s2">' </span><span class="se">}}</span><span class="s2">);</span><span class="se">\n</span><span class="s2">"</span>
-</span><span id="line-254">        <span class="n">func</span> <span class="o">+=</span> <span class="s2">"    if (!response.ok) throw new Error(`HTTP error! status: $</span><span class="si">{response.status}</span><span class="s2">`);</span><span class="se">\n</span><span class="s2">"</span>
+</span><span id="line-254">        <span class="n">func</span> <span class="o">+=</span> <span class="s2">"    if (!response.ok) throw new Error(`HTTP error! status: $</span><span class="si">{response.status}</span><span class="s2"> - ${await response.text()}`);</span><span class="se">\n</span><span class="s2">"</span>
 </span><span id="line-255">        <span class="n">func</span> <span class="o">+=</span> <span class="s2">"    return await response.json();</span><span class="se">\n</span><span class="s2">"</span>
 </span><span id="line-256">
 </span><span id="line-257">    <span class="n">func</span> <span class="o">+=</span> <span class="s2">"  }</span><span class="se">\n</span><span class="s2">"</span>
@@ -593,7 +593,7 @@
 </span><span id="line-402">            <span class="p">)</span>
 </span><span id="line-403">        <span class="n">func</span> <span class="o">+=</span> <span class="p">(</span>
 </span><span id="line-404">            <span class="s2">"    if (!response.ok) throw new Error("</span>
-</span><span id="line-405">            <span class="s2">"`HTTP error! status: $</span><span class="si">{response.status}</span><span class="s2">`);</span><span class="se">\n</span><span class="s2">"</span>
+</span><span id="line-405">            <span class="s2">"`HTTP error! status: $</span><span class="si">{response.status}</span><span class="s2"> - ${await response.text()}`);</span><span class="se">\n</span><span class="s2">"</span>
 </span><span id="line-406">        <span class="p">)</span>
 </span><span id="line-407">        <span class="n">func</span> <span class="o">+=</span> <span class="sa">f</span><span class="s2">"    return await response.json() as </span><span class="si">{</span><span class="n">return_type</span><span class="si">}</span><span class="s2">;</span><span class="se">\n</span><span class="s2">"</span>
 </span><span id="line-408">

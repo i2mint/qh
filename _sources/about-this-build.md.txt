@@ -5,19 +5,21 @@ orphan: true
 
 # About this build
 
-This documentation was built on **2026-12-24 03:29 UTC** from commit <a href="https://github.com/i2mint/qh/commit/b1813a657008dd46f952b39a88f9390f90df3edf"><code>b1813a6</code></a> on branch <code>master</code>, for **qh 0.0.33** (from <code>pyproject.toml</code>).
+This documentation was built on **2026-12-29 19:09 UTC** from commit <a href="https://github.com/i2mint/qh/commit/fa1183270c0769260c0ce04e2d6ba3e6bc4e2665"><code>fa11832</code></a> on branch <code>master</code>, for **qh 0.0.33** (from <code>pyproject.toml</code>).
 
-:::{note}
-Nothing suggests a mismatch: the tree was clean at the commit above, and the documented version is the one on PyPI.
+:::{warning}
+The documentation and the package may be misaligned:
+
+- The documented version (0.0.33) is behind the latest release on PyPI (0.0.34): `pip install qh` gives newer code than these docs describe.
 :::
 
 ## Source
 
 | | |
 |---|---|
-| Commit | <a href="https://github.com/i2mint/qh/commit/b1813a657008dd46f952b39a88f9390f90df3edf"><code>b1813a657008dd46f952b39a88f9390f90df3edf</code></a> |
+| Commit | <a href="https://github.com/i2mint/qh/commit/fa1183270c0769260c0ce04e2d6ba3e6bc4e2665"><code>fa1183270c0769260c0ce04e2d6ba3e6bc4e2665</code></a> |
 | Branch | <code>master</code> |
-| Tags at this commit | <code>0.0.33</code> |
+| Tags at this commit | none |
 | Working tree | clean |
 | Remote | <code>https://github.com/i2mint/qh</code> |
 
@@ -26,15 +28,15 @@ Nothing suggests a mismatch: the tree was clean at the commit above, and the doc
 | | |
 |---|---|
 | Repository | <code>i2mint/qh</code> |
-| Run | <a href="https://github.com/i2mint/qh/actions/runs/51500520821">51500520821</a> |
+| Run | <a href="https://github.com/i2mint/qh/actions/runs/52592962819">52592962819</a> |
 | Ref | <code>refs/heads/master</code> |
-| Event commit | <code>051fb69ca228c59f2c7794877bbbde2ad906fd0f</code> (in the history of the built commit) |
+| Event commit | <code>fa1183270c0769260c0ce04e2d6ba3e6bc4e2665</code> (in the history of the built commit) |
 
 ## Tools
 
 | | |
 |---|---|
-| epythet | 0.2.32 |
+| epythet | 0.2.36 |
 | Sphinx | 9.1.1 |
 | docutils | 0.22.4 |
 | Python | 3.12.16 |
@@ -53,14 +55,14 @@ Nothing suggests a mismatch: the tree was clean at the commit above, and the doc
 
 ## Package on PyPI
 
-Latest release: <a href="https://pypi.org/project/qh/0.0.33/">0.0.33</a>, the same as the documented version.
+Latest release: <a href="https://pypi.org/project/qh/0.0.34/">0.0.34</a>, newer than the documented version (0.0.33).
 
 ## Reproduce
 
 ```bash
 git clone https://github.com/i2mint/qh && cd qh
-git checkout b1813a657008dd46f952b39a88f9390f90df3edf
-pip install "epythet==0.2.32"
+git checkout fa1183270c0769260c0ce04e2d6ba3e6bc4e2665
+pip install "epythet==0.2.36"
 epythet quickstart . --ignore tests/ scrap/ examples/
 ```
 
